@@ -1,6 +1,3 @@
-# crispy-eureka
-未経験者python学習
-
 # 株式損益集計ツール
 
 ## 概要
